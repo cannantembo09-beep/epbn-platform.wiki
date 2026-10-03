@@ -107,4 +107,57 @@ Scale beyond limits. Cement the platform as ////second‑to‑none//
 
 This roadmap is not just milestones — it is a saga.
 
+# EBPN Platform Roadmap 📈
+
+## Executive Declaration
+The Roadmap is the **forward march** of EBPN. It defines milestones, timelines, and decisive impact. This is not just a plan — it is an **executive decree of progress**, ensuring no smallest idea is skipped.
+
+---
+
+## Core Principles
+- **Clarity of Vision** — Every milestone is documented with precision.  
+- **Heritage Continuity** — Progress reflects Ngoni and Zambian ceremonial order.  
+- **Decisive Impact** — Each step delivers measurable transformation.  
+- **Transparency** — Contributors and executives alike see the path ahead.  
+
+---
+
+## Milestone Categories
+1. **Foundation Milestones**  
+   - Initial setup, installation, and configuration.  
+   - Establishing the ceremonial ground for EBPN.  
+
+2. **Core Development Milestones**  
+   - Architecture refinement, module expansion, and agent orchestration.  
+   - The heartbeat of EBPN grows stronger.  
+
+3. **Governance Milestones**  
+   - Security audits, quality enforcement, and insights dashboards.  
+   - The shield and intelligence of the system.  
+
+4. **Community Milestones**  
+   - Documentation discipline, contributor onboarding, and support channels.  
+   - The voice of EBPN expands.  
+
+---
+
+## Timeline Narrative
+Visualize EBPN’s progress as a **royal procession**:  
+- The **foundation** is the ceremonial opening.  
+- The **core development** is the march of warriors.  
+- The **governance** is the council ensuring order.  
+- The **community** is the citizens joining the procession.  
+
+---
+
+## Rituals of Progress
+- **Quarterly Reviews** — Executive council evaluates milestones.  
+- **Contributor Trials** — Each feature passes testing rituals before release.  
+- **Heritage Alignment** — Every milestone reflects cultural symbolism.  
+
+---
+
+## Closing Decree
+The Roadmap is EBPN’s **executive march into the future**. It is not a list of tasks — it is a **constitution of progress**, cinematic, heritage‑rooted, and decisive.
+
 
