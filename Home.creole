@@ -1,7 +1,7 @@
-# Epbn‑Platform  
+# Epbn‑Platform# 
 ## Vision  
 ## How to Contribute  
-## Legacy in Motion# 🌍 Epbn‑Platform  
+## Legacy in Motion# 🌍 **Epbn-Platform**  
 *Second to None. Built to Endure.*
 
 ---
@@ -62,7 +62,11 @@ Establish the foundation. Build the core.
 Expand features. Strengthen collaboration.  
 
 ## Phase III: Legacy Eternal  
-Scale beyond limits. Cement the platform as second‑to‑none.  
+Scale beyond limits. Cement the platform as ////second‑to‑none//
+
+----
+
+//.  
 
 This roadmap is not just milestones — it is a saga.
 
