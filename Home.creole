@@ -160,4 +160,56 @@ Visualize EBPN’s progress as a **royal procession**:
 ## Closing Decree
 The Roadmap is EBPN’s **executive march into the future**. It is not a list of tasks — it is a **constitution of progress**, cinematic, heritage‑rooted, and decisive.
 
+# EBPN Platform Actions ⚡
 
+## Executive Declaration
+Actions are the **machinery of progress** within EBPN. They transform executive decrees into workflows, pipelines, and decisive execution. This page defines Actions as the **engine of motion**, ensuring no smallest idea is skipped.
+
+---
+
+## Core Principles
+- **Command Precision** — Every action is defined, documented, and executed without ambiguity.  
+- **Heritage Discipline** — Actions reflect Ngoni ceremonial order: structured, rhythmic, and purposeful.  
+- **Continuous Flow** — Pipelines run seamlessly, ensuring uninterrupted progress.  
+- **Accountable Execution** — Every action leaves a trace, every workflow is auditable.  
+
+---
+
+## Action Categories
+1. **Workflow Actions**  
+   - Automate builds, tests, and deployments.  
+   - The ceremonial rhythm of EBPN’s heartbeat.  
+
+2. **Governance Actions**  
+   - Enforce security checks, compliance rituals, and quality standards.  
+   - The shield embedded in execution.  
+
+3. **Analytical Actions**  
+   - Generate insights, dashboards, and reports.  
+   - The intelligence woven into progress.  
+
+4. **Orchestration Actions**  
+   - Coordinate multi‑module pipelines.  
+   - The generals of EBPN’s march, ensuring harmony.  
+
+---
+
+## Rituals of Execution
+- **Trigger Discipline** — Actions respond only to defined events.  
+- **Validation Trials** — Every action tested before ceremonial deployment.  
+- **Audit Trails** — Logs and reports ensure transparency.  
+- **Governance Oversight** — Executive council reviews critical workflows.  
+
+---
+
+## Cinematic Narrative
+Visualize EBPN actions as the **machinery of a grand palace**:  
+- The **workflow actions** are the gears turning daily.  
+- The **governance actions** are the locks ensuring safety.  
+- The **analytical actions** are the mirrors reflecting intelligence.  
+- The **orchestration actions** are the levers commanding harmony.  
+
+---
+
+## Closing Decree
+Actions are EBPN’s **engine of progress**. They are not mere tasks — they are **executive machinery**, heritage‑rooted, cinematic, and decisive in their impact.
