@@ -213,3 +213,147 @@ Visualize EBPN actions as the **machinery of a grand palace**:
 
 ## Closing Decree
 Actions are EBPN’s **engine of progress**. They are not mere tasks — they are **executive machinery**, heritage‑rooted, cinematic, and decisive in their impact.
+
+
+
+----
+
+# EBPN Platform Community 🌍
+
+## Executive Declaration
+The Community is the **voice of EBPN**. It is where contributors, guardians, and citizens of the platform gather. This page defines the **discipline of documentation** and the **channels of correspondence**, ensuring no smallest idea is lost.
+
+---
+
+## Core Principles
+- **Documentation Discipline** — Every contributor aligns with ceremonial standards.  
+- **Heritage Unity** — Community reflects Ngoni and Zambian cultural symbolism.  
+- **Transparency** — Communication is open, clear, and accountable.  
+- **Supportive Order** — Contributors are guided, not left adrift.  
+
+---
+
+## Community Pillars
+1. **Wiki Guidelines**  
+   - Standards for writing, formatting, and structuring pages.  
+   - Every smallest idea documented with precision.  
+
+2. **Contributor Onboarding**  
+   - Rituals for new members: orientation, training, and alignment.  
+   - Ensures heritage continuity in participation.  
+
+3. **Support Channels**  
+   - Contact points for assistance, collaboration, and executive correspondence.  
+   - The ceremonial voice of EBPN.  
+
+4. **Collaboration Rituals**  
+   - Pull requests, reviews, and discussions.  
+   - Every action aligned with executive order.  
+
+---
+
+## Rituals of Discipline
+- **Commit Notes** — Every change explained, no skipped details.  
+- **Review Trials** — Contributions undergo ceremonial validation.  
+- **Council Oversight** — Executive guardians ensure alignment with heritage.  
+
+---
+
+## Cinematic Narrative
+Visualize EBPN’s community as a **grand assembly hall**:  
+- The **wiki guidelines** are the laws inscribed on stone tablets.  
+- The **onboarding rituals** are the ceremonies welcoming new citizens.  
+- The **support channels** are the heralds carrying voices across the hall.  
+- The **collaboration rituals** are the debates and decrees shaping progress.  
+
+---
+
+## Closing Decree
+The Community is EBPN’s **living voice**. It is not a crowd — it is a **heritage‑rooted council**, cinematic in its discipline, decisive in its correspondence, and eternal in its unity.
+
+
+----
+# EBPN Platform Constitution 📜
+
+## 🏛 Home
+The sovereign gateway. Declares EBPN’s vision, heritage, and mission. Sets the tone: EBPN is not just software, it is a system of order rooted in Ngoni and Zambian heritage.  
+- Vision — Why EBPN exists.  
+- Mission — What EBPN enforces.  
+- Heritage — Cultural roots woven into technology.  
+
+---
+
+## ⚙️ Setup
+The initiation ritual. Every dependency, every prerequisite, no detail skipped.  
+- Installation — Step‑by‑step onboarding.  
+- Configuration — Environment variables, secrets, parameters.  
+- Deployment — Staging, production, scaling.  
+
+---
+
+## 🚀 Usage
+Immediate immersion. First commands, instant results.  
+- Quick Start — First commands, immediate impact.  
+- Modules — Each subsystem documented as a sovereign unit.  
+- CLI Reference — Command‑line mastery.  
+
+---
+
+## 🧩 Development
+The executive blueprint.  
+- Architecture — Cinematic diagrams, flows, schematics.  
+- Contributing — Rules of engagement for collaborators.  
+- Testing — Unit, integration, assurance.  
+
+---
+
+## 🛡 Governance
+The shield of the system.  
+- Security — Protocols, audits, compliance.  
+- Quality — Standards, benchmarks, decisive metrics.  
+- Insights — Analytics, monitoring, dashboards.  
+
+---
+
+## 📈 Projects
+The forward march.  
+- Roadmap — Milestones, timelines, decisive impact.  
+- Agents — Automation, orchestration, workforce order.  
+- Actions — Workflows, pipelines, premium execution.  
+
+---
+
+## 🤖 Agents
+The invisible workforce of EBPN. They execute commands, enforce workflows, and maintain order with precision.  
+- Operational Agents — Handle routine tasks.  
+- Governance Agents — Enforce compliance and security.  
+- Analytical Agents — Collect insights and intelligence.  
+- Orchestration Agents — Coordinate workflows across modules.  
+
+---
+
+## ⚡ Actions
+The machinery of progress. Transform decrees into workflows, pipelines, and decisive execution.  
+- Workflow Actions — Automate builds, tests, deployments.  
+- Governance Actions — Enforce security and quality.  
+- Analytical Actions — Generate insights and dashboards.  
+- Orchestration Actions — Coordinate multi‑module pipelines.  
+
+---
+
+## 🌍 Community
+The voice of EBPN. Contributors, guardians, and citizens gather here.  
+- Wiki Guidelines — Standards for writing and formatting.  
+- Contributor Onboarding — Rituals for new members.  
+- Support Channels — Contact points for assistance.  
+- Collaboration Rituals — Pull requests, reviews, discussions.  
+
+---
+
+## Closing Decree
+The EBPN Platform Constitution is not just documentation — it is a **living executive order**. Every page is a decree, every section a cinematic directive, every smallest idea preserved. Rooted in heritage, scaled with precision, enforced with governance, and voiced through community, EBPN stands as a **sovereign system of order**.
+
+
+----
+
+
